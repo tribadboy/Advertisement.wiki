@@ -12,7 +12,7 @@
 <a id="1"></a>
 ## _**Keyword Designing**_
 ### Match Type
-* **B**road Match(Modifier)  **+**
+* **B**road Match(Modifier  **+**)
 * **P**hrase Match  ""
 * **E**xact Match  []
 
@@ -28,18 +28,14 @@
 
 
 ### Negative Keyword List
-* **Exclude Other Country, State and Territory**
-> eg: Washington,Boston,Cleveland,UK...
-* **Exclude Other Loan Object**   
-> eg: Business Loan,Automobile,Automobiles,Car,Mobile,Computer...
-* **Avoid Keywords**  
-> eg: bad credit,low income,payday loan...
-* **Exclude Other Search Purpose**  
-> eg: Career,Course,College,Job,License,Salary,Login...
-* **Exclude Specific List**
-> eg: Calculator List: calc, calcu, calculator, calculators...  
-* **Previous Negative Keywords List**
-> ......
+|Category | Example|
+| ------- | ------ |
+| **Other Country, State and Territory** | eg: Washington,Boston,Cleveland,UK...|
+| **Other Loan Object** | eg: Business Loan,Automobile,Automobiles,Car,Mobile,Computer... |
+| **Avoid Keywords** | eg: bad credit,low income,payday loan... |
+| **Other Search Purpose** | eg: Career,Course,College,Job,License,Salary,Login...|
+| **Specific List** | eg: Calculator List: calc, calcu, calculator, calculators... |
+| **Previous Negative List** | ...... |
 
 ***
 
@@ -152,6 +148,15 @@ Assign spend each day , or share budget in shared library.
 
 <a id="5"></a>
 ## _**Data Tracking And Analytics**_
+
+### Data columns:
+* Impr.
+* Clicks
+* CTR
+* Avg CPC
+* Cost
+* Quality Score  
+...
 
 ### Tools:
 * Adwords Tag Manager
