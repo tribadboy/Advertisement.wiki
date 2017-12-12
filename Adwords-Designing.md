@@ -2,7 +2,7 @@
 **Date: 12/12/2017**
 # Main Content
 <a href="#1"> _**1.Keyword Designing**_ </a>  
-<a href="#2"> _**2.Delivery Designing**_ </a>  
+<a href="#2"> _**2.Ad Delivery**_ </a>  
 <a href="#3"> _**3.Bid Strategy**_ </a>  
 <a href="#4"> _**4.Audience Designing**_ </a>  
 <a href="#5"> _**5.Data Tracking And Analytics**_ </a>  
@@ -40,7 +40,7 @@
 ***
 
 <a id="2"></a>
-## _**Delivery Designing**_
+## _**Ad Delivery**_
 
 ### Network
 1. Search Network  ★
