@@ -20,10 +20,10 @@
 
 |Category | Match| Example |
 |---------|------|---------|
-|**1.Rate**|P,E|home +loan +rate,today +mortgage +rate...|
-|**2.Purchase/Refinance/Cashout**|P,E|"purchase loan","refinance rate"...|
-|**3.year 7/15/30 arm**|B,+|+7 arm loan, 30 mortgage rate...|
-|**4.State (append)**|B,+,P|+california +mortgage rate,+Phoenix +home +loan...|
+|**1. Rate**|P,E|home +loan +rate,today +mortgage +rate...|
+|**2. Purchase/Refinance/Cashout**|P,E|"purchase loan","refinance rate"...|
+|**3. 7/15/30 Year Arm**|B,+|+7 arm loan, 30 mortgage rate...|
+|**4. State (append)**|B,+,P|+california +mortgage rate,+Phoenix +home +loan...|
 |**...**|...|...|
 
 
@@ -46,13 +46,16 @@
 <a id="2"></a>
 ## _**Delivery Designing**_
 
-### Delivery Method  
-1. Standard ★ 
-2. Accelerate
-
 ### Network
 1. Search Network  ★
 2. Display Network
+
+### Delivery Method & Ad Rotation
+1. Standard ★ 
+2. Accelerate
+3. Do not optimize (Rotate ads indefinitly) 
+4. Optimize (Prefer best performing ads) ★
+5. Ip Exclusion ★
 
 ### Landing Page
  click ad => Lp: step1 => step2 => ... step n => Thanks page (collect lead)  
@@ -81,6 +84,16 @@
 
 ### Device
 * Computers, Mobile Phones, Tablets
+
+### Schedule
+* Saturday to Sunday, 11.am ~ 12.pm
+* Start Date: 01/01/2018 &emsp;&emsp;  End Date:None
+
+### Demographics
+* Age: 18-24, 25-34, 35-44, 45-54, 55-64, 65+, _**Unknown**_
+* Gender: Male, Female, _**Unknown**_
+* Household Income: Top 10%, 11-20%, ... , Lower 50%, _**Unknown**_
+* Combinations = Age * Gender * Househole Income
 
 ### Planing
 Subject: Rate  
@@ -112,14 +125,36 @@ State or Territory Name t1, t2, ... t3 (could appear in keywords)
 <a id="3"></a>
 ## _**Bid Strategy**_
 
+### Bidding & Bid Adjustment
+* Auto Bid Strategies (Target CPA, MAX Click, ... )
+* Manual Big Strategies (Standard, Enhanced CPC) ★
+* Keywords : Max.CPC, Avg.CPC
+* Adjust: -90% ~ +900% (Device, Schedule, Location, Remarketing, ...)
+
+### Budget
+Assign spend each day , or share budget in shared library.
+
+
 ***
 
 <a id="4"></a>
 ## _**Audience Designing**_
 
+* All visitors
+* Converted users
+* Unconverted users
+
+### Remarketing List:
+* Increase biding: _**Unconverted users**_
+* Exclusion Audience: _**Converted users**_
+
 ***
 
 <a id="5"></a>
 ## _**Data Tracking And Analytics**_
+
+### Tools:
+* Adwords Tag Manager
+* Google Analytics
 
 ***
