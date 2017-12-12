@@ -10,7 +10,7 @@
 ***
 
 <a id="1"></a>
-## Keyword Designing
+## _**Keyword Designing**_
 ### Match Type
 * **B**road Match(Modifier)  **+**
 * **P**hrase Match  ""
@@ -28,7 +28,7 @@
 
 
 ### Negative Keyword List
-* **Exclude Other Country, State and territory**
+* **Exclude Other Country, State and Territory**
 > eg: Washington,Boston,Cleveland,UK...
 * **Exclude Other Loan Object**   
 > eg: Business Loan,Automobile,Automobiles,Car,Mobile,Computer...
@@ -44,24 +44,82 @@
 ***
 
 <a id="2"></a>
-## Delivery Designing
+## _**Delivery Designing**_
 
+### Delivery Method  
+1. Standard ★ 
+2. Accelerate
 
+### Network
+1. Search Network  ★
+2. Display Network
 
+### Landing Page
+ click ad => Lp: step1 => step2 => ... step n => Thanks page (collect lead)  
+    &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ι=> Sindeo Blog Article
+
+### Ad & Extension
+> Tech. **Keyword Insertion**     
+> eg:  
+> Headline: Home Mortgage {KeyWord:Rate}  
+> Keywords: "Smart Rate", "Low Rate", "30 Arm Rate" ...    
+> Display:  Home Mortgage Smart/Low/30 Arm Rate ...   
+
+> Tech. **Business Data Feeds**     
+> directory: Share Library / Business Data   
+> As you create a text ad, include a customizer anywhere except for the final URL field.    
+> eg:   
+> format: {=DataSetName.AttributeName}.  
+> APR.Type = 3.5  
+> Description: Low Rates From {=APR.Type}% APR. Tap Now. A Better Way to Get a Mortgage.  
+> Display: Low Rates From 3.5% APR. Tap Now. A Better Way to Get a Mortgage.  
+
+### Location
+1. Target Location
+2. Exclude Location ★  
+> Assign ads show people in US, exclude some specific states and territories.
+
+### Device
+* Computers, Mobile Phones, Tablets
+
+### Planing
+Subject: Rate  
+Assume 3 kind of keywords K1, K2, K3   
+Location: L1, L2, ... , L3   
+State or Territory Name t1, t2, ... t3 (could appear in keywords)  
+<table>
+<tr><th>Keyword Feature</th><th>Location</th><th>Campaign</th><th>AdGroup(Keywords)</th><th>Ad Creative</th></tr>
+<tr><td rowspan='6'>With state name</td><td rowspan='6'>all location</td><td rowspan='1'>C-K1</td><td>K1&t1,K1&t2,...,K1&tk</td><td>{specific t}</td></tr>
+<tr><td>C-K2</td><td>K2&t1,K2&t2,...,K2&tk</td><td>{specific t}</td></tr>
+<td rowspan='4'>C-K3</td><td>K3&t1</td><td>{t1}</td></tr>
+<tr><td>K3&t2</td><td>{t2}</td></tr>
+<tr><td>...</td><td>...</td></tr>
+<tr><td>K3&tk</td><td>{tk}</td></tr>
+<tr><td rowspan='10'>Without state name</td><td rowspan='3'>L1</td><td rowspan='3'>C-L1</td><td>K1</td><td>K1+L1</td></tr>
+<tr><td>K2</td><td>K2+L1</td></tr>
+<tr><td>K3</td><td>K3+L1</td></tr>
+<tr><td rowspan='3'>L2</td><td rowspan='3'>C-L2</td><td>K1</td><td>rotation K1 / K1+L2</td></tr>
+<tr><td>K2</td><td>K2</td></tr>
+<tr><td>K3</td><td>K2+L2</td></tr>
+<tr><td>...</td><td>...</td><td>...</td><td>...</td></tr>
+<tr><td rowspan='3'>Ln</td><td rowspan='3'>C-Ln</td><td>K1</td><td>...</td></tr>
+<tr><td>K2</td><td>...</td></tr>
+<tr><td>K3</td><td>...</td></tr>
+</table>
 
 ***
 
 <a id="3"></a>
-## Bid Strategy
+## _**Bid Strategy**_
 
 ***
 
 <a id="4"></a>
-## Audience Designing
+## _**Audience Designing**_
 
 ***
 
 <a id="5"></a>
-## Data Tracking And Analytics
+## _**Data Tracking And Analytics**_
 
 ***
