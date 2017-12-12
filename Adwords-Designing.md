@@ -20,10 +20,10 @@
 
 |Category | Match| Example |
 |---------|------|---------|
-|**1. Rate**|P,E|home +loan +rate,today +mortgage +rate...|
-|**2. Purchase/Refinance/Cashout**|P,E|"purchase loan","refinance rate"...|
-|**3. 7/15/30 Year Arm**|B,+|+7 arm loan, 30 mortgage rate...|
-|**4. State (append)**|B,+,P|+california +mortgage rate,+Phoenix +home +loan...|
+|**1.Rate**|P,E|home +loan +rate,today +mortgage +rate...|
+|**2.Purchase/Refinance/Cashout**|P,E|"purchase loan","refinance rate"...|
+|**3.7/15/30 Year Arm**|B,+|+7 arm loan, 30 mortgage rate...|
+|**4.State (append)**|B,+,P|+california +mortgage rate,+Phoenix +home +loan...|
 |**...**|...|...|
 
 
