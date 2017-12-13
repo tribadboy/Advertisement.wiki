@@ -109,7 +109,7 @@ State or Territory Name t1, t2, ... tk (could appear in keywords)
 <tr><td>K3</td><td>K3+L1</td></tr>
 <tr><td rowspan='3'>L2</td><td rowspan='3'>C-L2</td><td>K1</td><td>rotation K1 / K1+L2</td></tr>
 <tr><td>K2</td><td>K2</td></tr>
-<tr><td>K3</td><td>K2+L2</td></tr>
+<tr><td>K3</td><td>K3+L2</td></tr>
 <tr><td>...</td><td>...</td><td>...</td><td>...</td></tr>
 <tr><td rowspan='3'>Ln</td><td rowspan='3'>C-Ln</td><td>K1</td><td>...</td></tr>
 <tr><td>K2</td><td>...</td></tr>
@@ -159,7 +159,34 @@ Assign spend each day , or share budget in shared library.
 ...
 
 ### Tools:
-* Adwords Tag Manager
-* Google Analytics
+* _**Conversion Tracking**_  
+Name: Conversion-ThanksPage  
+Value: Same value (or not set value)  
+Count: Every / One  
+Conversion Window: 30 days  
+Attribution Model:   Last Click, First Click, Linear, Time Decay, Position Based  
+> _Global Site Tag:_   
+> <!-- Global site tag (gtag.js) - Google AdWords: 827729196 -->  
+> `<script async src="https://www.googletagmanager.com/gtag/js?id=AW-12345678"></script>`    
+> &emsp;`<script>`    
+> &emsp;`window.dataLayer = window.dataLayer || [];`    
+> &emsp;`function gtag(){dataLayer.push(arguments);}`    
+> &emsp;`gtag('js', new Date());`    
+> &emsp;`gtag('config', 'AW-12345678');`    
+> `</script>`  
+  
+> _Event Snippet:_   
+> <!-- Global site tag (gtag.js) - Google AdWords: 827729196 -->  
+> `<script async src="https://www.googletagmanager.com/gtag/js?id=AW-12345678"></script>`    
+> &emsp;`<script>`    
+> &emsp;`window.dataLayer = window.dataLayer || [];`    
+> &emsp;`function gtag(){dataLayer.push(arguments);}`    
+> &emsp;`gtag('js', new Date());`    
+> &emsp;`gtag('config', 'AW-12345678');`    
+> `</script>` 
+
+
+* _**Adwords Tag Manager**_
+* _**Google Analytics**_
 
 ***
