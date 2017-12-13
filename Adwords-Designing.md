@@ -94,8 +94,8 @@
 ### Planing
 Subject: Rate  
 Assume 3 kind of keywords K1, K2, K3   
-Location: L1, L2, ... , L3   
-State or Territory Name t1, t2, ... t3 (could appear in keywords)  
+Location: L1, L2, ... , Ln   
+State or Territory Name t1, t2, ... tk (could appear in keywords)  
 <table>
 <tr><th>Keyword Feature</th><th>Location</th><th>Campaign</th><th>AdGroup(Keywords)</th><th>Ad Creative</th></tr>
 <tr><td rowspan='6'>With state name</td><td rowspan='6'>all location</td><td rowspan='1'>C-K1</td><td>K1&t1,K1&t2,...,K1&tk</td><td>{specific t}</td></tr>
