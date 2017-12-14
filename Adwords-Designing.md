@@ -149,7 +149,42 @@ Assign spend each day , or share budget in shared library.
 <a id="5"></a>
 ## _**Data Tracking And Analytics**_
 
-### Data columns:
+### Ad URLS
+
+* Tracking Template 
+ 
+| ValueTrack | Explaination |
+| ---------- | ------- |
+| {campaignid} | in level account |
+| {adgroupid} | in level account or level campaign |
+| {targetid} | eg: “aud-456:kwd-123” |
+| {loc_interest_ms} | interesting location |
+| {loc_physical_ms} | physical location |
+| {matchtype} | b: broad, p: phrase, e: exact |
+| {network} | g: google search, s: partner search, d: display |  
+| {network} | m: mobile, t: tablets, c: computer |
+| {creative} | ad id |
+| {keyword} | match keywords |
+| {adposition} | eg: "1t2", 1st page and 2nd position |
+| {ifmobile:[value]} | ... |
+| {ifnotmobile:[value]} | ... |
+| {ifsearch:[value]} | ... |
+| ... | ... |
+ 
+* Final Url   
+eg: https://start.sindeo.com/az/  
+* Custome Parameter  
+eg: {_color}=xxx
+* Usage
+> eg:   
+> In AdGroup:  {_color}=red  
+> In Ad: {_color}=blue   
+> Template: _**{lpurl}?device={device}&matchtype={matchtype}&color={_color}**_   
+> Display: https://start.sindeo.com/az/?device=c&matchtype=b&color=blue    
+
+
+
+### Adwords Data columns:
 * Impr.
 * Clicks
 * CTR
@@ -161,11 +196,12 @@ Assign spend each day , or share budget in shared library.
 ### Tools:
 * _**Conversion Tracking**_  
 Name: Conversion-ThanksPage  
-Value: Same value (or not set value)  
+Value: Same value $1 USD (or not set value)  
 Count: Every / One  
 Conversion Window: 30 days  
 Attribution Model:   Last Click, First Click, Linear, Time Decay, Position Based  
 > **_Global Site Tag:_**   
+>  
 > <!-- Global site tag (gtag.js) - Google AdWords: 827729196 -->  
 > `<script async src="https://www.googletagmanager.com/gtag/js?id=AW-12345678"></script>`    
 > `<script>`    
@@ -175,7 +211,8 @@ Attribution Model:   Last Click, First Click, Linear, Time Decay, Position Based
 > &emsp;`gtag('config', 'AW-12345678');`    
 > `</script>`  
   
-> **_Event Snippet:_**  &emsp;&emsp; _(PageLoad / Click)_  
+> **_Event Snippet:_**  &emsp;&emsp; _(PageLoad / Click)_    
+>  
 > `<!-- Event snippet for Conversion-Thanks conversion page -->`   
 > `<script>`    
 > &emsp;`gtag('event', 'conversion', {'send_to': 'AW-12345678/xxxxxxxxxxxxxx'});`  
