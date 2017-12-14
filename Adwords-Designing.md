@@ -134,14 +134,18 @@ _Relevance = CTR + Keywords Relevance + ..._
 _Condition: &emsp;Ad<sub>x</sub> (Position k),&emsp;  Ad<sub>y</sub> (Position k+1), &emsp;  △ (like $0.01)_ 
 
 
-### Bidding & Bid Adjustment
-* Auto Bid Strategies (Target CPA, MAX Click, ... )
-* Manual Big Strategies (Standard, Enhanced CPC) ★
-* Keywords : Max.CPC, Avg.CPC
-* Adjust: -90% ~ +900% (Device, Schedule, Location, Remarketing, ...)
+### Bidding Strategies 
+* Keywords: Max.CPC  
+* Automated Bid  
+ Maximize Clicks, Target Search Page Location, Target Outranking Share, Target CPA, Maximize Conversions, ... 
+* Manual Big ★  
+ Standard, Enhanced CPC   
+### Bidding Adjustment:  
+* Range: -90% ~ +900%   
+* Reason: Device, Schedule, Location, Remarketing, ...
 
 ### Budget
-Assign spend each day , or share budget in shared library.
+&emsp;&emsp;Assign spend each day , or share budget in shared library.
 
 
 ***
@@ -188,8 +192,7 @@ Assign spend each day , or share budget in shared library.
 eg: https://www.emample.com/category/  
 * Custome Parameter  
 eg: {_color}=xxx
-* Usage
-> eg:   
+> Usage:   
 > In AdGroup:  {_color}=red  
 > In Ad: {_color}=blue   
 > Template: _**{lpurl}?device={device}&matchtype={matchtype}&color={_color}**_   
