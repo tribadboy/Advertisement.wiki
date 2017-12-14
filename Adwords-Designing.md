@@ -82,7 +82,7 @@
 * Computers, Mobile Phones, Tablets
 
 ### Schedule
-* Saturday to Sunday, 11.am ~ 12.pm
+* Sunday to Saturday, 11.am ~ 12.pm
 * Start Date: 01/01/2018 &emsp;&emsp;  End Date:None
 
 ### Demographics
@@ -153,8 +153,8 @@ Assign spend each day , or share budget in shared library.
 * Impr.
 * Clicks
 * CTR
-* Avg CPC
-* Cost
+* Avg.CPC, Avg.Pos
+* Conversions, Cost/Conv, Conv.rate, Conv.value,
 * Quality Score  
 ...
 
@@ -165,25 +165,39 @@ Value: Same value (or not set value)
 Count: Every / One  
 Conversion Window: 30 days  
 Attribution Model:   Last Click, First Click, Linear, Time Decay, Position Based  
-> _Global Site Tag:_   
+> **_Global Site Tag:_**   
 > <!-- Global site tag (gtag.js) - Google AdWords: 827729196 -->  
 > `<script async src="https://www.googletagmanager.com/gtag/js?id=AW-12345678"></script>`    
-> &emsp;`<script>`    
+> `<script>`    
 > &emsp;`window.dataLayer = window.dataLayer || [];`    
 > &emsp;`function gtag(){dataLayer.push(arguments);}`    
 > &emsp;`gtag('js', new Date());`    
 > &emsp;`gtag('config', 'AW-12345678');`    
 > `</script>`  
   
-> _Event Snippet:_   
-> <!-- Global site tag (gtag.js) - Google AdWords: 827729196 -->  
-> `<script async src="https://www.googletagmanager.com/gtag/js?id=AW-12345678"></script>`    
-> &emsp;`<script>`    
-> &emsp;`window.dataLayer = window.dataLayer || [];`    
-> &emsp;`function gtag(){dataLayer.push(arguments);}`    
-> &emsp;`gtag('js', new Date());`    
-> &emsp;`gtag('config', 'AW-12345678');`    
-> `</script>` 
+> **_Event Snippet:_**  &emsp;&emsp; _(PageLoad / Click)_  
+> `<!-- Event snippet for Conversion-Thanks conversion page -->`   
+> `<script>`    
+> &emsp;`gtag('event', 'conversion', {'send_to': 'AW-12345678/xxxxxxxxxxxxxx'});`  
+> `</script>`   
+>  
+> `<!-- Event snippet when someone clicks on the chosen link or button. -->`  
+> `<script>`  
+> &emsp;`function gtag_report_conversion(url) {`  
+>  &emsp;&emsp;`var callback = function () {`    
+>    &emsp;&emsp;&emsp;`if (typeof(url) != 'undefined') {`  
+>      &emsp;&emsp;&emsp;&emsp;`window.location = url;`  
+>    &emsp;&emsp;&emsp;`}`  
+>  &emsp;&emsp;`};`  
+>  &emsp;&emsp;`gtag('event', 'conversion', {`  
+>      &emsp;&emsp;&emsp;`'send_to': 'AW-12345678/xxxxxxxxxxxxxxxx',`  
+>      &emsp;&emsp;&emsp;`'event_callback': callback`  
+>  &emsp;&emsp;`});`  
+>  &emsp;&emsp;`return false;`  
+> &emsp;`}`  
+> `</script>`  
+
+
 
 
 * _**Adwords Tag Manager**_
