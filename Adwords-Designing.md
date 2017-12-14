@@ -14,7 +14,11 @@
 ### Match Type
 * **B**road Match(Modifier  **+**)
 * **P**hrase Match  ""
-* **E**xact Match  []
+* **E**xact Match  []  
+ 
+<img src="https://conversionxl.com/wp-content/uploads/2014/09/modified-broad-visualization.png" width="65%" height="40%">  
+
+Image Source URL: https://conversionxl.com/blog/themes-modified-broad-match-winning-ppc-strategy/
 
 ### Planing
 
@@ -127,7 +131,7 @@ _QS = Relevance + User Experience_
 _Relevance = CTR + Keywords Relevance + ..._  
  
 * _**Actual.CPC<sub>x</sub> = Max.CPC<sub>y</sub> * QS<sub>y</sub> / QS<sub>x</sub> + △**_  
-_Condition: &emsp;Ad<sub>x</sub> (Rank k),&emsp;  Ad<sub>y</sub> (Rank k+1), &emsp;  △ (like .01)_ 
+_Condition: &emsp;Ad<sub>x</sub> (Position k),&emsp;  Ad<sub>y</sub> (Position k+1), &emsp;  △ (like $0.01)_ 
 
 
 ### Bidding & Bid Adjustment
@@ -181,7 +185,7 @@ Assign spend each day , or share budget in shared library.
 | ... | ... |
  
 * Final Url   
-eg: https://start.sindeo.com/az/  
+eg: https://www.emample.com/category/  
 * Custome Parameter  
 eg: {_color}=xxx
 * Usage
@@ -189,7 +193,7 @@ eg: {_color}=xxx
 > In AdGroup:  {_color}=red  
 > In Ad: {_color}=blue   
 > Template: _**{lpurl}?device={device}&matchtype={matchtype}&color={_color}**_   
-> Display: https://start.sindeo.com/az/?device=c&matchtype=b&color=blue    
+> Display: https://www.example.com/category/?device=c&matchtype=b&color=blue    
 
 
 
