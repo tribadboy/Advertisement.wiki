@@ -121,6 +121,15 @@ State or Territory Name t1, t2, ... tk (could appear in keywords)
 <a id="3"></a>
 ## _**Bid Strategy**_
 
+### Formula
+* _**Ad Pos. = Max Bid * Quality Score * Expected Impact of Extensions**_   
+QS = Relevance + User Expersion   
+Relevance = CTR + Keywords Relevance + ...  
+ 
+* _**Actual.CPC<sub>x</sub> = Max.CPC<sub>y</sub> * QS<sub>y</sub> / QS<sub>x</sub> + △**_
+###### &emsp;&emsp;Condition: &emsp;Ad<sub>x</sub> (Rank k),&emsp;  Ad<sub>y</sub> (Rank k+1), &emsp;  △ (like $0.01) 
+
+
 ### Bidding & Bid Adjustment
 * Auto Bid Strategies (Target CPA, MAX Click, ... )
 * Manual Big Strategies (Standard, Enhanced CPC) ★
