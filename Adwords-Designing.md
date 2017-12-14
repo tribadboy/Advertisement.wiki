@@ -1,7 +1,7 @@
 **Only Concerned With The First Version Of Landing Page**  
 **Date: 12/12/2017**
 # Main Content
-<a href="#1"> _**1.Keyword Designing**_ </a>  
+ <a href="#1"> _**1.Keyword Designing**_ </a>  
 <a href="#2"> _**2.Ad Delivery**_ </a>  
 <a href="#3"> _**3.Bid Strategy**_ </a>  
 <a href="#4"> _**4.Audience Designing**_ </a>  
@@ -123,11 +123,11 @@ State or Territory Name t1, t2, ... tk (could appear in keywords)
 
 ### Formula
 * _**Ad Pos. = Max Bid * Quality Score * Expected Impact of Extensions**_   
-QS = Relevance + User Expersion   
-Relevance = CTR + Keywords Relevance + ...  
+_QS = Relevance + User Experience_   
+_Relevance = CTR + Keywords Relevance + ..._  
  
-* _**Actual.CPC<sub>x</sub> = Max.CPC<sub>y</sub> * QS<sub>y</sub> / QS<sub>x</sub> + △**_
-###### &emsp;&emsp;Condition: &emsp;Ad<sub>x</sub> (Rank k),&emsp;  Ad<sub>y</sub> (Rank k+1), &emsp;  △ (like $0.01) 
+* _**Actual.CPC<sub>x</sub> = Max.CPC<sub>y</sub> * QS<sub>y</sub> / QS<sub>x</sub> + △**_  
+_Condition: &emsp;Ad<sub>x</sub> (Rank k),&emsp;  Ad<sub>y</sub> (Rank k+1), &emsp;  △ (like .01)_ 
 
 
 ### Bidding & Bid Adjustment
