@@ -86,6 +86,7 @@ https://instapage.com/blog/how-adwords-extensions-generate-sales
 | App Extension | ...... |
 | Message Extension | ...... |
 | Automated Extension | ...... |
+| ... | ...... |
 
 Image Source Url:   
 http://dsim.in/blog/2017/10/07/10-adwords-ad-extensions-additional-bonuses/
