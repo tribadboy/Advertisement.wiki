@@ -20,6 +20,7 @@
 
 Image Source URL: https://conversionxl.com/blog/themes-modified-broad-match-winning-ppc-strategy/
 
+
 ### Planing
 
 |Category | Match| Example |
@@ -57,11 +58,45 @@ Image Source URL: https://conversionxl.com/blog/themes-modified-broad-match-winn
 4. Optimize (Prefer best performing ads) ★
 5. Ip Exclusion ★
 
+### Ad Style & Extension (Example)
+
+_**Headline1**_:  &emsp;&emsp;&emsp;&emsp; `Oakley.com`  
+_**Headline2**_:  &emsp;&emsp;&emsp;&emsp;`Oakley® Sunglasses`  
+_**Display URL**_:  &emsp;&emsp;&emsp;`www.oakley.com/Sunglasses`  
+_**Description**_: &emsp;&emsp;&emsp;`Get The Latest Sunglass Styles.Free Shipping & Free Returns`   
+_**Callout Extension**_: &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`Custom Sunglasses · Performance Outerwear `   
+_**Structured Snippet Extension**_:  &emsp;`Categories: Sport Sunglasses, Lifestyle Sunglasses, PRIZM Sunglasses...`   
+_**Review Extension**_: &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`Oakley has 30,769 followers on Google+`    
+_**Sitelinks Extensions**_: &emsp;&emsp;&emsp;&emsp; ...... 
+
+
+
+<img src="https://instapage.com/wp-content/uploads/2015/10/adwords-extension-structured-snippet-sunglasses.jpg" width="70%" height="40%">  
+ 
+Image Source URL:   
+https://instapage.com/blog/how-adwords-extensions-generate-sales
+
+<br>
+
+| Ad Extension | Example |
+| ----------   | :------- |
+| Location Extension | <img src="http://dsim.in/blog/wp-content/uploads/2017/10/location-ex-e1507383037764.png" width="70%" height="45%">  |
+| Call Extension | <img src="http://dsim.in/blog/wp-content/uploads/2017/10/dsimad-call.png" width="70%" height="50%">  |
+| Price Extension | <img src="http://dsim.in/blog/wp-content/uploads/2017/10/google-adwords-price-extensions-desktop.png" width="70%" height="45%">  |
+| App Extension | ...... |
+| Message Extension | ...... |
+| Automated Extension | ...... |
+
+Image Source Url:   
+http://dsim.in/blog/2017/10/07/10-adwords-ad-extensions-additional-bonuses/
+
+<br>
+
 ### Landing Page
  click ad => Lp: step1 => step2 => ... step n => Thanks page (collect lead)  
     &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ι=> Sindeo Blog Article
 
-### Ad & Extension
+### Ad Technology
 > Tech. **Keyword Insertion**     
 > eg:  
 > Headline: Home Mortgage {KeyWord:Rate}  
