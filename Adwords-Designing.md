@@ -218,7 +218,7 @@ Conversion Window: 30 days
 Attribution Model:   Last Click, First Click, Linear, Time Decay, Position Based  
 > **_Global Site Tag:_**   
 >  
-> <!-- Global site tag (gtag.js) - Google AdWords: 827729196 -->  
+> <!-- Global site tag (gtag.js) - Google AdWords:12345678 -->  
 > `<script async src="https://www.googletagmanager.com/gtag/js?id=AW-12345678"></script>`    
 > `<script>`    
 > &emsp;`window.dataLayer = window.dataLayer || [];`    
@@ -250,10 +250,13 @@ Attribution Model:   Last Click, First Click, Linear, Time Decay, Position Based
 > &emsp;`}`  
 > `</script>`  
 
+gtag parameter: currency, value, transaction_id( minimize duplicate conversions )
 
 
-
-* _**Adwords Tag Manager**_
-* _**Google Analytics**_
+* _**Google Analytics**_  
+_Condition_: Link Adwords and Analytics, and turn on the feature of auto-tagging.    
+Analytics => Adwords:   
+Data Columns: Bounce Rate, Pages/Session, Avg Session Duration, % new Sessions    
+Warning: New Adwords UI cannot import the data of GA, so please switch into previous version.    
 
 ***
