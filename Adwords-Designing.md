@@ -138,7 +138,7 @@ _Condition: &emsp;Ad<sub>x</sub> (Position k),&emsp;  Ad<sub>y</sub> (Position k
 * Keywords: Max.CPC  
 * Automated Bid  
  Maximize Clicks, Target Search Page Location, Target Outranking Share, Target CPA, Maximize Conversions, ... 
-* Manual Big ★  
+* Manual Bid ★  
  Standard, Enhanced CPC   
 ### Bidding Adjustment:  
 * Range: -90% ~ +900%   
@@ -179,7 +179,7 @@ _Condition: &emsp;Ad<sub>x</sub> (Position k),&emsp;  Ad<sub>y</sub> (Position k
 | {loc_physical_ms} | physical location |
 | {matchtype} | b: broad, p: phrase, e: exact |
 | {network} | g: google search, s: partner search, d: display |  
-| {network} | m: mobile, t: tablets, c: computer |
+| {device} | m: mobile, t: tablets, c: computer |
 | {creative} | ad id |
 | {keyword} | match keywords |
 | {adposition} | eg: "1t2", 1st page and 2nd position |
