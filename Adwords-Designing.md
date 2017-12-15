@@ -140,7 +140,7 @@ _Condition: &emsp;Ad<sub>x</sub> (Position k),&emsp;  Ad<sub>y</sub> (Position k
  Maximize Clicks, Target Search Page Location, Target Outranking Share, Target CPA, Maximize Conversions, ... 
 * Manual Bid ★  
  Standard, Enhanced CPC   
-### Bidding Adjustment:  
+### Bidding Adjustment  
 * Range: -90% ~ +900%   
 * Reason: Device, Schedule, Location, Remarketing, ...
 
@@ -158,12 +158,13 @@ _Condition: &emsp;Ad<sub>x</sub> (Position k),&emsp;  Ad<sub>y</sub> (Position k
 * Increase biding: _**Unconverted users**_
 * Exclusion Audience: _**Converted users**_
 
-### Remarketing List:
+### Remarketing List
 * Visited Page Rule  
 1. Url Contains:  (eg: thanks, type=purchase, ...)
 2. Referrer Url Contains (eg: www.google.com, ...)
 3. With Specific Tags: (eg: custom tag ...)
-4. Logical Operators: AND, OR  
+4. Special Date (eg: Chritmas Day, ...)
+5. Logical Operators: AND, OR  
 * Initial List Size:   
 Include people from the past 30 days  /  Start with an empty list  
 * Membership Duration:  
@@ -208,7 +209,7 @@ eg: {_color}=xxx
 
 
 
-### Adwords Data columns:
+### Adwords Data columns
 * Impr.
 * Clicks
 * CTR
@@ -217,7 +218,7 @@ eg: {_color}=xxx
 * Quality Score  
 ...
 
-### Tools:
+### Tools
 * _**Conversion Tracking**_  
 Name: Conversion-ThanksPage  
 Value: Same value $1 USD (or not set value)  
