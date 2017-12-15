@@ -153,13 +153,21 @@ _Condition: &emsp;Ad<sub>x</sub> (Position k),&emsp;  Ad<sub>y</sub> (Position k
 <a id="4"></a>
 ## _**Audience Designing**_
 
-* All visitors
-* Converted users
-* Unconverted users
-
-### Remarketing List:
+### Plan
+* Category: _**All visitors, Converted users, Unconverted users**_  
 * Increase biding: _**Unconverted users**_
 * Exclusion Audience: _**Converted users**_
+
+### Remarketing List:
+* Visited Page Rule  
+1. Url Contains:  (eg: thanks, type=purchase, ...)
+2. Referrer Url Contains (eg: www.google.com, ...)
+3. With Specific Tags: (eg: custom tag ...)
+4. Logical Operators: AND, OR  
+* Initial List Size:   
+Include people from the past 30 days  /  Start with an empty list  
+* Membership Duration:  
+xx days  
 
 ***
 
@@ -249,14 +257,14 @@ Attribution Model:   Last Click, First Click, Linear, Time Decay, Position Based
 >  &emsp;&emsp;`return false;`  
 > &emsp;`}`  
 > `</script>`  
+> gtag parameter: currency, value, transaction_id ( minimize duplicate conversions )  
 
-gtag parameter: currency, value, transaction_id( minimize duplicate conversions )
-
+<br>
 
 * _**Google Analytics**_  
 _Condition_: Link Adwords and Analytics, and turn on the feature of auto-tagging.    
-Analytics => Adwords:   
-Data Columns: Bounce Rate, Pages/Session, Avg Session Duration, % new Sessions    
-Warning: New Adwords UI cannot import the data of GA, so please switch into previous version.    
+> Analytics => Adwords:    
+> Data Columns: Bounce Rate, Pages/Session, Avg Session Duration, % new Sessions    
+> Warning: New Adwords UI cannot import the data of GA, so please switch into previous version.    
 
 ***
