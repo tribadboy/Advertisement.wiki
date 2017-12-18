@@ -63,7 +63,7 @@ Image Source URL: https://conversionxl.com/blog/themes-modified-broad-match-winn
 _**Headline1**_:  &emsp;&emsp;&emsp;&emsp; `Oakley.com`  
 _**Headline2**_:  &emsp;&emsp;&emsp;&emsp;`Oakley® Sunglasses`  
 _**Display URL**_:  &emsp;&emsp;&emsp;`www.oakley.com/Sunglasses`  
-_**Description**_: &emsp;&emsp;&emsp;`Get The Latest Sunglass Styles.Free Shipping & Free Returns`   
+_**Description**_: &emsp;&emsp;&emsp;`Get The Latest Sunglass Styles.Free Shipping & Free Returns.`   
 _**Callout Extension**_: &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`Custom Sunglasses · Performance Outerwear `   
 _**Structured Snippet Extension**_:  &emsp;`Categories: Sport Sunglasses, Lifestyle Sunglasses, PRIZM Sunglasses...`   
 _**Review Extension**_: &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`Oakley has 30,769 followers on Google+`    
@@ -196,11 +196,11 @@ _Condition: &emsp;Ad<sub>x</sub> (Position k),&emsp;  Ad<sub>y</sub> (Position k
 
 ### Remarketing List
 * Visited Page Rule  
-1. Url Contains:  (eg: thanks, type=purchase, ...)
-2. Referrer Url Contains (eg: www.google.com, ...)
-3. With Specific Tags: (eg: custom tag ...)
-4. Special Date (eg: Chritmas Day, ...)
-5. Logical Operators: AND, OR  
+&emsp;1. Url Contains:  (eg: thanks, type=purchase, ...)   
+&emsp;2. Referrer Url Contains (eg: www.google.com, ...)   
+&emsp;3. With Specific Tags: (eg: custom tag ...)   
+&emsp;4. Special Date (eg: Chritmas Day, ...)   
+&emsp;5. Logical Operators: AND, OR     
 * Initial List Size:   
 Include people from the past 30 days  /  Start with an empty list  
 * Membership Duration:  
