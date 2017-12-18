@@ -171,10 +171,15 @@ _Condition: &emsp;Ad<sub>x</sub> (Position k),&emsp;  Ad<sub>y</sub> (Position k
 
 
 ### Bidding Strategies 
-* Keywords: Max.CPC  
-* Automated Bid  
+* Automated Bidding  
  Maximize Clicks, Target Search Page Location, Target Outranking Share, Target CPA, Maximize Conversions, ... 
-* Manual Bid ★  
+
+| Goal | Bid Strategy | Range | Type |
+| ---- | ------------ | ----- | ---- |
+| Increase clicks | **Max Clicks** | Campaign,AdGroup,Keywords | standard / portfolio |
+| Increase visibility | **Increase visibility** | 
+
+* Manual Bidding ★  
  Standard, Enhanced CPC   
 ### Bidding Adjustment  
 * Range: -90% ~ +900%   
