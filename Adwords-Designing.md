@@ -304,6 +304,17 @@ Attribution Model:   Last Click, First Click, Linear, Time Decay, Position Based
 <br>
 
 * _**Google Analytics**_  
+
+> _**Tracking Code**_    
+>  <!-- Global site tag (gtag.js) - Google Analytics -->    
+>  `<script async src="https://www.googletagmanager.com/gtag/js?id=UA-12345678-1"></script>`    
+> `<script>`   
+>   &emsp;`window.dataLayer = window.dataLayer || [];`     
+>   &emsp;`function gtag(){dataLayer.push(arguments);}`   
+>   &emsp;`gtag('js', new Date());`     
+>   &emsp;`gtag('config', 'UA-12345678-1');`    
+> `</script>`    
+
 _Condition_: Link Adwords and Analytics, and turn on the feature of auto-tagging.    
 > Analytics => Adwords:    
 > Data Columns: Bounce Rate, Pages/Session, Avg Session Duration, % new Sessions    
