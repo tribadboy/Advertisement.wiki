@@ -320,4 +320,29 @@ _Condition_: Link Adwords and Analytics, and turn on the feature of auto-tagging
 > Data Columns: Bounce Rate, Pages/Session, Avg Session Duration, % new Sessions    
 > Warning: New Adwords UI cannot import the data of GA, so please switch into previous version.    
 
+### Plan
+
+<table>
+<tr><th>Requirements</th><th>Category</th><th>Event</th></tr>
+<tr><td rowspan="2" align="center">Rate</td><td align="center">Single Page</td><td>
+Rate1(apply click), Rate1(apply conv), <br>
+Rate1(learn click), Rate1(learn conv), <br> 
+Rate1(expert click), Rate1(expert conv),  <br>
+Rate1(select click), Rate1(select conv),  <br>
+Rate1(mrtg calcu), Rate1(refi calcu), Rate1(affo calcu), <br>
+Rate1(start click), Rate1(start conv), <br>
+[ Rate1(pur start conv), Rate1(refi start conv), Rate1(cash start conv) ]
+</td></tr>
+<tr><td align="center">Multiple Steps</td><td>
+Rate2(apply click), Rate2(apply conv), <br>
+Rate2(learn click), Rate2(learn conv), <br> 
+Rate2(expert click), Rate2(expert conv),  <br>
+Rate2(select click), Rate2(select conv),  <br>
+Rate2(mrtg calcu), Rate2(refi calcu), Rate2(affo calcu), <br>
+Rate2(step purpose), Rate2(step location), Rate2(step value), Rate2(step submit), <br>
+Rate2(cash conv), Rate2(lower conv), Rate2(pur conv)
+
+</td></tr>
+</table>
+
 ***
