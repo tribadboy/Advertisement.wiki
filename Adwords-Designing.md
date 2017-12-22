@@ -315,6 +315,19 @@ Attribution Model:   Last Click, First Click, Linear, Time Decay, Position Based
 >   &emsp;`gtag('config', 'UA-12345678-1');`    
 > `</script>`    
 
+> _**Events(Goal)**_    
+> `<!-- Google Analytics -->`        
+> `<script>`    
+> &emsp;`window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;`    
+> &emsp;`ga('create', 'UA-XXXXX-Y', 'auto');`    
+> &emsp;`ga('send', 'pageview');`  
+> &emsp;`# ga('send', 'event', 'Video', 'play', 'cats.mp4');`      
+> `</script>`    
+> `<script async src='https://www.google-analytics.com/analytics.js'></script>`    
+> `<!-- End Google Analytics -->`    
+
+<br>
+
 _Condition_: Link Adwords and Analytics, and turn on the feature of auto-tagging.    
 > Analytics => Adwords:    
 > Data Columns: Bounce Rate, Pages/Session, Avg Session Duration, % new Sessions    
