@@ -260,7 +260,7 @@ eg: {_color}=xxx
 ...
 
 ### Tools
-* _**Conversion Tracking**_  
+* _**Adwords (Conversion Tracking)**_  
 Name: Conversion-ThanksPage  
 Value: Same value $1 USD (or not set value)  
 Count: Every / One  
@@ -305,7 +305,8 @@ Attribution Model:   Last Click, First Click, Linear, Time Decay, Position Based
 
 * _**Google Analytics**_  
 
-> _**Tracking Code**_    
+> _**gtag.js (new version)**_  
+>      
 >  <!-- Global site tag (gtag.js) - Google Analytics -->    
 >  `<script async src="https://www.googletagmanager.com/gtag/js?id=UA-12345678-1"></script>`    
 > `<script>`   
@@ -313,15 +314,21 @@ Attribution Model:   Last Click, First Click, Linear, Time Decay, Position Based
 >   &emsp;`function gtag(){dataLayer.push(arguments);}`   
 >   &emsp;`gtag('js', new Date());`     
 >   &emsp;`gtag('config', 'UA-12345678-1');`    
+>   &emsp;`gtag('event', 'event_name(xxxx)', {`     
+>   &emsp;&emsp;  `'event_category': 'xxxx',`  
+>   &emsp;&emsp;  `['event_action' : 'xxxx',]  #default event_name`     
+>   &emsp;&emsp;  `'event_label': 'xxxx'`    
+>   &emsp;`});`   
 > `</script>`    
 
-> _**Events(Goal)**_    
-> `<!-- Google Analytics -->`        
+> _**analytics.js (previous version)**_      
+>    
+> `<!-- Google Analytics -->`         
 > `<script>`    
 > &emsp;`window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;`    
 > &emsp;`ga('create', 'UA-XXXXX-Y', 'auto');`    
 > &emsp;`ga('send', 'pageview');`  
-> &emsp;`# ga('send', 'event', 'Video', 'play', 'cats.mp4');`      
+> &emsp;`ga('send', 'event', 'Video(category)', 'play(action)', 'cats.mp4(label)');`      
 > `</script>`    
 > `<script async src='https://www.google-analytics.com/analytics.js'></script>`    
 > `<!-- End Google Analytics -->`    
