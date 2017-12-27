@@ -6,6 +6,7 @@
 <a href="#3"> _**3.Bid Strategy**_ </a>  
 <a href="#4"> _**4.Audience Designing**_ </a>  
 <a href="#5"> _**5.Data Tracking And Analytics**_ </a>  
+<a href="#6"> _**6.Adwords Assistant Tools**_ </a> 
 
 ***
 
@@ -366,3 +367,11 @@ Rate2(cash conv), Rate2(lower conv), Rate2(pur conv)
 </table>
 
 ***
+
+<a id="6"></a>
+## _**Adwords Assistant tools**_
+
+* Adwords API
+* Adwords Scripts
+* Adwords Editor
+* Adwords Manager Account
