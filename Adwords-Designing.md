@@ -305,9 +305,10 @@ Attribution Model:   Last Click, First Click, Linear, Time Decay, Position Based
 <br>
 
 * _**Google Analytics**_  
+History: ga.js => analytics.js => gtag.js   
 
-> _**gtag.js (new version)**_  
->      
+> _**gtag.js**_  
+>       
 >  <!-- Global site tag (gtag.js) - Google Analytics -->    
 >  `<script async src="https://www.googletagmanager.com/gtag/js?id=UA-12345678-1"></script>`    
 > `<script>`   
@@ -322,7 +323,7 @@ Attribution Model:   Last Click, First Click, Linear, Time Decay, Position Based
 >   &emsp;`});`   
 > `</script>`    
 
-> _**analytics.js (previous version)**_      
+> _**analytics.js**_      
 >    
 > `<!-- Google Analytics -->`         
 > `<script>`    
