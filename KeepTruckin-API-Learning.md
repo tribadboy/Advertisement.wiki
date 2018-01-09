@@ -37,6 +37,7 @@ http://support.keeptruckin.com/articles/Tutorial/Connect-your-mobile-device-to-y
 
 url: https://keeptruckin.wpengine.com/wp-content/uploads/2017/09/Announcing-the-KeepTruckin-ELD-with-Cellular.jpg
 
+ELD => cELD   
 > In the past, our ELD’s were dependent on a driver’s mobile data plan. They were able to store data on the device itself, but that data did not transfer until a mobile device connected to the ELD and the internet. However, KeepTruckin Cell Enabled ELD’s have a built in sim card which allows the vehicle location to be updated on our servers and the fleet manager’s dashboard in real time. 
 
 <br>
@@ -47,8 +48,8 @@ url: https://keeptruckin.wpengine.com/wp-content/uploads/2017/09/Announcing-the-
 
 * Role: Driver , Fleet_User , Admin  
 
-| Role | Operate | Service |
-| ---- | ------- | ------- |
+| Role | Platform | Service |
+| :----: | :-------: | ------- |
 | Driver | Mobile App | record HOS, create inspection reports, send messages etc |
 | Fleet_User/Admin | Web Dashboard | receive GPS, driver performance, vehicle fault codes, IFTA, and fuel consumption information in real time |
 
