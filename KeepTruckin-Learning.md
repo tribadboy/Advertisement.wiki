@@ -1,4 +1,14 @@
-### API: 
+**Date: 01/09/2018**
+# Main Content
+<a href="#1"> _**1.API Requirement**_ </a>  
+<a href="#2"> _**2.Preparation**_ </a>  
+<a href="#3"> _**3.Endpoints**_ </a>  
+<a href="#4"> _**4.Glassory**_ </a>  
+
+***
+
+<a id="1"></a>
+### API Requirement: 
 * Protocal:  HTTPS    
 * Request Method:  _**GET**_ , _**PUT**_ , _**POST**_ , _**DELETE**_  
 * Response Type:  JSON/XML 
@@ -27,6 +37,7 @@ eg:  https://api.keeptruckin.com/v1/users
   
 <br>
 
+<a id="2"></a>
 ### Preparation
 * KT ELD Installation  
 http://support.keeptruckin.com/articles/Tutorial/Install-and-assign-the-ELD
@@ -42,33 +53,45 @@ ELD => cELD
 
 <br>
 
+<a id="3"></a>
 ### Endpoints
 
 #### User
 
-* Role: Driver , Fleet_User , Admin  
+* Role: `Driver , Fleet_User , Admin`  
 
 | Role | Platform | Service |
 | :----: | :-------: | ------- |
 | Driver | Mobile App | record HOS, create inspection reports, send messages etc |
 | Fleet_User/Admin | Web Dashboard | receive GPS, driver performance, vehicle fault codes, IFTA, and fuel consumption information in real time |
 
-
+* duty_status: `off_duty , on_duty , sleeper , driving , waiting`
+* **cycle , exception , violation**
+* group_id: (fleet_user access)
+* group_visibility: `all/limited` (fleet_user)
 
 
 #### Vehicles
+> Location information, fault codes, fuel consumption, IFTA distance reports, etc.     
+> In order to start tracking this information, you'll need to assign an ELD Device object to your vehicle.   
 
 #### ELD  
+> Assign an ELD device record to a Vehicle record before using the hardware otherwise the data will not be attributed to the specific vehicle.
+
 
 #### Groups
-> A collection of drivers or vehichles  
+> A collection of drivers or vehichles  .
 
 #### HOS 
 
-* /available_time `List company drivers with available times`
-* /hours_of_service `List company drivers with hours of service`
-* /hos_violations `List company drivers' HOS violations`
-* /logs `List company drivers' HOS logs`
+* /available_time    
+> `List company drivers with available times`    
+* /hours_of_service    
+> `List company drivers with hours of service`    
+* /hos_violations    
+> `List company drivers' HOS violations`    
+* /logs    
+> `List company drivers' HOS logs`    
 
 #### Locations
 * Vehicles Locations & Driver Locations & Current Driver/Vehicle
@@ -77,6 +100,8 @@ ELD => cELD
 * 4:17'
 
 #### Inspection Reports
+* vehicle & mechanic & driver (signature)  
+* defects  
 
 #### IFTA Reports
 * 4:53'
@@ -93,6 +118,7 @@ ELD => cELD
 
 <br>
 
+<a id="4"></a>
 ### Glossary
 | Name | Description |
 | :----: | ----------- |
