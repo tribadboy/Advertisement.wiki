@@ -26,6 +26,17 @@ eg:  https://api.keeptruckin.com/v1/users
 `page_no`  int32  default 1     
   
 
+### Preparation
+* KT ELD Installation  
+http://support.keeptruckin.com/articles/Tutorial/Install-and-assign-the-ELD
+* App Connection   
+http://support.keeptruckin.com/articles/Tutorial/Connect-your-mobile-device-to-your-vehicle-s-ELD
+* Data Transmition   
+<img src="https://keeptruckin.wpengine.com/wp-content/uploads/2017/09/Announcing-the-KeepTruckin-ELD-with-Cellular.jpg" width="65%" height="60%"> 
+
+url: https://keeptruckin.wpengine.com/wp-content/uploads/2017/09/Announcing-the-KeepTruckin-ELD-with-Cellular.jpg
+
+
 ### Endpoints
 
 #### User
@@ -35,7 +46,10 @@ eg:  https://api.keeptruckin.com/v1/users
 | Role | Operate | Service |
 | ---- | ------- | ------- |
 | Driver | Mobile App | record HOS, create inspection reports, send messages etc |
-| Fleet_User/Admin | Web Dashboard | check and manage the fleet data |
+| Fleet_User/Admin | Web Dashboard | receive GPS, driver performance, vehicle fault codes, IFTA, and fuel consumption information in real time |
+
+
+
 
 #### Vehicles
 
