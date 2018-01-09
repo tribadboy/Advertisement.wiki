@@ -25,6 +25,7 @@ eg:  https://api.keeptruckin.com/v1/users
 `per_page`  int32  default 25 (<100)    
 `page_no`  int32  default 1     
   
+<br>
 
 ### Preparation
 * KT ELD Installation  
@@ -36,6 +37,9 @@ http://support.keeptruckin.com/articles/Tutorial/Connect-your-mobile-device-to-y
 
 url: https://keeptruckin.wpengine.com/wp-content/uploads/2017/09/Announcing-the-KeepTruckin-ELD-with-Cellular.jpg
 
+> In the past, our ELD’s were dependent on a driver’s mobile data plan. They were able to store data on the device itself, but that data did not transfer until a mobile device connected to the ELD and the internet. However, KeepTruckin Cell Enabled ELD’s have a built in sim card which allows the vehicle location to be updated on our servers and the fleet manager’s dashboard in real time. 
+
+<br>
 
 ### Endpoints
 
@@ -85,3 +89,24 @@ url: https://keeptruckin.wpengine.com/wp-content/uploads/2017/09/Announcing-the-
 #### Webhook
 
 > To compute the webhook signature, take the HMAC-SHA1 hex digest of the JSON payload using the shared secret.
+
+<br>
+
+### Glossary
+| Name | Description |
+| :----: | ----------- |
+| AOBRD | Automatic On-Board Recording Device |
+| DOT | Department Of Transport |
+| DVIR | Driver Vehicle Inspection Reports |
+| ECU | Electronic Control Unit |
+| ELD | Electronic Logging Device |
+| EOBR | Electronic On-Board Records |
+| FMCSA | Federal Motor Carrier Safety Administration |
+| HOS | Hours Pf Service |
+| IFTA | International Fuel Tax Agreement |
+| VIN | Vehicle Identification Number |
+
+
+
+
+
