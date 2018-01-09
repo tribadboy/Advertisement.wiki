@@ -102,7 +102,7 @@ url: https://keeptruckin.wpengine.com/wp-content/uploads/2017/09/Announcing-the-
 | ELD | Electronic Logging Device |
 | EOBR | Electronic On-Board Records |
 | FMCSA | Federal Motor Carrier Safety Administration |
-| HOS | Hours Pf Service |
+| HOS | Hours Of Service |
 | IFTA | International Fuel Tax Agreement |
 | VIN | Vehicle Identification Number |
 
