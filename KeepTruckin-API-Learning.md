@@ -16,7 +16,58 @@ eg:  https://api.keeptruckin.com/v1/users
 | `X-Metric-Units` | `<true for metric system of units>` |
 | `X-User-Id` | `<Fleet admin's user id>` |
 | `Accept` | `application/json(xml)` |  
+| `X-KT-Webhook-Signature` | `<Computed signature>` | 
 
-| Request Params | Type | Value |
-| -------------- | ---- | ----- |
-| `per_page` |
+<br>
+
+* Appearing in the GET Requests without id  
+
+`per_page`  int32  default 25 (<100)    
+`page_no`  int32  default 1     
+  
+
+### Endpoints
+
+#### User
+
+* Role: Driver , Fleet_User , Admin  
+
+| Role | Operate | Service |
+| ---- | ------- | ------- |
+| Driver | Mobile App | record HOS, create inspection reports, send messages etc |
+| Fleet_User/Admin | Web Dashboard | check and manage the fleet data |
+
+#### Vehicles
+
+#### ELD  
+
+#### Groups
+> A collection of drivers or vehichles  
+
+#### HOS 
+
+* /available_time `List company drivers with available times`
+* /hours_of_service `List company drivers with hours of service`
+* /hos_violations `List company drivers' HOS violations`
+* /logs `List company drivers' HOS logs`
+
+#### Locations
+* Vehicles Locations & Driver Locations & Current Driver/Vehicle
+
+#### Messages
+* 4:17'
+
+#### Inspection Reports
+
+#### IFTA Reports
+* 4:53'
+
+#### Fault Codes
+* 6:22'
+
+#### Driver Performance Events
+* Hard Acceleration, Hard Brake, and Hard Corner 
+
+#### Webhook
+
+> To compute the webhook signature, take the HMAC-SHA1 hex digest of the JSON payload using the shared secret.
