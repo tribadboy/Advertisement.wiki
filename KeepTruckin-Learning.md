@@ -97,13 +97,21 @@ ELD => cELD
 * Vehicles Locations & Driver Locations & Current Driver/Vehicle
 
 #### Messages
+* Specific users / Group Users
 * 4:17'
 
 #### Inspection Reports
 * vehicle & mechanic & driver (signature)  
-* defects  
+1. Vehicle Inspection
+
+2. Report Defects
+3. Sign Off
+4. Corrective Action and Certification of Repairs 
 
 #### IFTA Reports
+* Summary / Trip
+* Date , Jurisdiction , Vehicle , Distance , Odometer
+* Fuel Type , Volume , Cost
 * 4:53'
 
 #### Fault Codes
@@ -123,6 +131,7 @@ ELD => cELD
 | Name | Description |
 | :----: | ----------- |
 | AOBRD | Automatic On-Board Recording Device |
+| CMV | Commercial Motor Vehicle |
 | DOT | Department Of Transport |
 | DVIR | Driver Vehicle Inspection Reports |
 | ECU | Electronic Control Unit |
@@ -131,6 +140,7 @@ ELD => cELD
 | FMCSA | Federal Motor Carrier Safety Administration |
 | HOS | Hours Of Service |
 | IFTA | International Fuel Tax Agreement |
+| TMS | Transportation Management Systems |
 | VIN | Vehicle Identification Number |
 
 
