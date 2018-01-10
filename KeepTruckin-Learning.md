@@ -98,6 +98,7 @@ ELD => cELD
 
 #### Messages
 * Specific users / Group Users
+* Send pictures & share locations (driver)  
 * 4:17'
 
 #### Inspection Reports
@@ -115,6 +116,8 @@ ELD => cELD
 * 4:53'
 
 #### Fault Codes
+* Open / Closed
+* Constant / Intermittent
 * 6:22'
 
 #### Driver Performance Events
