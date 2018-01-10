@@ -46,10 +46,14 @@ http://support.keeptruckin.com/articles/Tutorial/Connect-your-mobile-device-to-y
 * Data Transmition   
 <img src="https://keeptruckin.wpengine.com/wp-content/uploads/2017/09/Announcing-the-KeepTruckin-ELD-with-Cellular.jpg" width="65%" height="60%"> 
 
-url: https://keeptruckin.wpengine.com/wp-content/uploads/2017/09/Announcing-the-KeepTruckin-ELD-with-Cellular.jpg
+image url: https://keeptruckin.wpengine.com/wp-content/uploads/2017/09/Announcing-the-KeepTruckin-ELD-with-Cellular.jpg
 
 ELD => cELD   
 > In the past, our ELD’s were dependent on a driver’s mobile data plan. They were able to store data on the device itself, but that data did not transfer until a mobile device connected to the ELD and the internet. However, KeepTruckin Cell Enabled ELD’s have a built in sim card which allows the vehicle location to be updated on our servers and the fleet manager’s dashboard in real time. 
+
+Related Documents:   
+https://keeptruckin.com/blog/keeptruckin-eld-cellular/   
+http://support.keeptruckin.com/articles/FAQ/Cellular-Enabled-ELD-cELD   
 
 <br>
 
@@ -84,14 +88,10 @@ ELD => cELD
 
 #### HOS 
 
-* /available_time    
-> `List company drivers with available times`    
-* /hours_of_service    
-> `List company drivers with hours of service`    
-* /hos_violations    
-> `List company drivers' HOS violations`    
-* /logs    
-> `List company drivers' HOS logs`    
+* /available_time    > `List company drivers with available times`    
+* /hours_of_service    > `List company drivers with hours of service`    
+* /hos_violations    > `List company drivers' HOS violations`    
+* /logs    > `List company drivers' HOS logs`    
 
 #### Locations
 * Vehicles Locations & Driver Locations & Current Driver/Vehicle
