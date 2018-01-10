@@ -157,6 +157,8 @@ State or Territory Name t1, t2, ... tk (could appear in keywords)
 <tr><td>K3</td><td>...</td></tr>
 </table>
 
+No more than one ad from your ad account can show at a time.
+
 ***
 
 <a id="3"></a>
