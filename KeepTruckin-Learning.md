@@ -4,6 +4,7 @@
 <a href="#2"> _**2.Preparation**_ </a>  
 <a href="#3"> _**3.Endpoints**_ </a>  
 <a href="#4"> _**4.Glassory**_ </a>  
+<a href="#5"> _**5.KeepTruckin VS HOS247**_ </a>
 
 ***
 
@@ -146,7 +147,31 @@ http://support.keeptruckin.com/articles/FAQ/Cellular-Enabled-ELD-cELD
 | TMS | Transportation Management Systems |
 | VIN | Vehicle Identification Number |
 
+<br>
 
+<a id="5"></a>
+### KeepTruckin VS HOS247  
+
+* API:   
+ Temporary Consequence:   
+
+| Function | KeepTruckin | HOS247 | HOS Description |
+| :------: | :---------: | :----: | :---------: |
+| `User` | ✔ | ✔ | User + Driver |
+| `Vehicle` | ✔ | ✔ | -- |
+| `Group` | ✔ | ✘ | -- |
+| `ELD` | ✔ | ✔ | -- |
+| `HOS avaiable time` | ✔ | ✔ | Latest driver statuses |
+| `HOS hours of service` | ✔ | ✔ | Latest driver statuses |
+| `HOS violations` | ✔ | ✔ | daily_log_summaries |
+| `HOS logs` | ✔ | ✔ | hos-events |
+| `Location` | ✔ | ✔ | Latest driver statuses, vehicle status |
+| `Messages` | ✔ | ✘ | -- |
+| `Inspection Reports` | ✔ | ✔ | -- |
+| `IFTA Reports` | ✔ | ? | -- |
+| `Fault Codes` | ✔ | ? | vehicle statuses |
+| `Driver Performance` | ✔ | ✘ | -- |
+| `Webhook` | ✔ | ✘ | -- |
 
 
 
