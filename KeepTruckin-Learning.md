@@ -144,8 +144,16 @@ http://support.keeptruckin.com/articles/FAQ/Cellular-Enabled-ELD-cELD
 | FMCSA | Federal Motor Carrier Safety Administration |
 | HOS | Hours Of Service |
 | IFTA | International Fuel Tax Agreement |
+| PC | Personal Conveyance |
 | TMS | Transportation Management Systems |
 | VIN | Vehicle Identification Number |
+| YM | Yard Move |
+
+> _**Yard Move**_: Yard move is designed for those moments when you’re moving your truck, but you’re not really "driving". An example of this is when you’ve been asked to move a few metres in a parking lot or you’re picking up a load and you need to get a bit closer to the loading dock. When you use the yard move feature, you will still be logged as on-duty. However, the time you spend in yard move will not cut into your available drive time.  
+  
+> _**Personal Conveyance**_: Personal conveyance is when you use your truck for personal transport. For example: when you’re finished work for the day (so, off-duty) and you drive your truck home. When using personal conveyance, you will be logged as off-duty driving. This will not impact your drive, shift, or cycle time at all.    
+
+Related Document: https://blog.bigroad.com/blog/a-guide-to-understanding-personal-conveyance-and-yard-move
 
 <br>
 
