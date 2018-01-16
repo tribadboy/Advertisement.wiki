@@ -145,6 +145,7 @@ http://support.keeptruckin.com/articles/FAQ/Cellular-Enabled-ELD-cELD
 | HOS | Hours Of Service |
 | IFTA | International Fuel Tax Agreement |
 | PC | Personal Conveyance |
+| SB | Sleeper Berth |
 | TMS | Transportation Management Systems |
 | VIN | Vehicle Identification Number |
 | YM | Yard Move |
