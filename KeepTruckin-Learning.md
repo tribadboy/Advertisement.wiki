@@ -52,6 +52,8 @@ image url: https://keeptruckin.wpengine.com/wp-content/uploads/2017/09/Announcin
 ELD => cELD   
 > In the past, our ELD’s were dependent on a driver’s mobile data plan. They were able to store data on the device itself, but that data did not transfer until a mobile device connected to the ELD and the internet. However, KeepTruckin Cell Enabled ELD’s have a built in sim card which allows the vehicle location to be updated on our servers and the fleet manager’s dashboard in real time. 
 
+> **ELD collects ongoing driver performance, idle time, and fuel consumption. This information is then updated on the Fleet Manager’s dashboard in real time and the cELD will work in the United States, Canada and Mexico. Driver HoS data will still need to come from the KeepTruckin app on the driver’s cell or tablet device.**
+
 Related Documents:   
 https://keeptruckin.com/blog/keeptruckin-eld-cellular/   
 http://support.keeptruckin.com/articles/FAQ/Cellular-Enabled-ELD-cELD   
