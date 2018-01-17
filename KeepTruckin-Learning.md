@@ -49,6 +49,13 @@ http://support.keeptruckin.com/articles/Tutorial/Connect-your-mobile-device-to-y
 
 image url: https://keeptruckin.wpengine.com/wp-content/uploads/2017/09/Announcing-the-KeepTruckin-ELD-with-Cellular.jpg
 
+Basic Image:    
+<img src="https://github.com/tribadboy/Advertisement/blob/master/ELD%20Basic%20Solution.png" width="60%" height="60%">
+
+image url: https://www.uscellular.com/business/eld/index.html    
+
+Special Example: http://www.assuredtelematics.com/blog-details.php?id=908#sthash.qBbmyShc.dpbs    
+
 ELD => cELD   
 > In the past, our ELD’s were dependent on a driver’s mobile data plan. They were able to store data on the device itself, but that data did not transfer until a mobile device connected to the ELD and the internet. However, KeepTruckin Cell Enabled ELD’s have a built in sim card which allows the vehicle location to be updated on our servers and the fleet manager’s dashboard in real time. 
 
@@ -137,6 +144,7 @@ http://support.keeptruckin.com/articles/FAQ/Cellular-Enabled-ELD-cELD
 | Name | Description |
 | :----: | ----------- |
 | AOBRD | Automatic On-Board Recording Device |
+| BLE | Bluetooth Low Energy |
 | CMV | Commercial Motor Vehicle |
 | DOT | Department Of Transport |
 | DVIR | Driver Vehicle Inspection Reports |
